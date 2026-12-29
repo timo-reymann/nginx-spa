@@ -1,5 +1,11 @@
 nginx-spa
 ===
+
+<p align="center">
+	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/nginx-spa/master/.github/images/logo.png">
+    <br />
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/nginx-spa.svg?label=version)](https://github.com/timo-reymann/nginx-spa/releases)
 [![DockerHub](https://img.shields.io/docker/pulls/timoreymann/nginx-spa)](https://hub.docker.com/r/timoreymann/nginx-spa)
@@ -7,8 +13,6 @@ nginx-spa
 [![Detect new releases and build docker image on new version](https://github.com/timo-reymann/nginx-spa/actions/workflows/main.yml/badge.svg)](https://github.com/timo-reymann/nginx-spa/actions/workflows/main.yml)
 
 <p align="center">
-	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/nginx-spa/master/.github/images/logo.png">
-    <br />
     This is a really simple docker image to run your spa via docker without any configuration.
 </p>
 

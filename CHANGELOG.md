@@ -1,3 +1,9 @@
+## [6.2.0](https://github.com/timo-reymann/nginx-spa/compare/6.1.0...6.2.0) (2026-12-30)
+
+### Features
+
+* Serve text responses with utf-8 charset ([#51](https://github.com/timo-reymann/nginx-spa/issues/51)) ([ee99201](https://github.com/timo-reymann/nginx-spa/commit/ee9920148b50e48bf6c15cbccfae3573159549a2))
+
 ## [6.1.0](https://github.com/timo-reymann/nginx-spa/compare/6.0.4...6.1.0) (2026-10-25)
 
 ### Features
